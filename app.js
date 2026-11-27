@@ -16,7 +16,7 @@ const FULL_SIDE = 1280, FULL_QUALITY = 0.82;
 const THUMB_SIDE = 240, THUMB_QUALITY = 0.75;
 const DATA_FILE = 'elf-data.json';
 const COFFEE_URL = 'https://buymeacoffee.com/gionzana';
-const GITHUB_URL = 'https://github.com/rb-gith?tab=repositories';
+const MORE_APPS_URL = 'https://rb-gith.github.io/';
 const POOL = 'pool';
 /* Occasions: two built in (stored by key, shown translated), plus the user's own (stored by name) */
 const BUILT_IN = ['christmas', 'birthday'];
@@ -271,7 +271,7 @@ const svg = {
 
 const creditHtml = () => `<footer class="credit">
   <p>${tr('madeBy')} · <a href="${COFFEE_URL}" target="_blank" rel="noopener">${tr('coffee')}</a></p>
-  <p>${tr('moreApps', `<a href="${GITHUB_URL}" target="_blank" rel="noopener">github</a>`)}</p>
+  <p>${tr('moreApps')} <a href="${MORE_APPS_URL}" target="_blank" rel="noopener">${tr('moreAppsLink')}</a></p>
 </footer>`;
 
 /* A thin bar showing how many gifts are at each stage */
@@ -412,9 +412,10 @@ function formHtml() {
   const options = [`<option value="">${tr('notDecided')}</option>`]
     .concat(people.slice().sort(byCreated).map(p => `<option value="${esc(p.id)}" ${p.id === f.personId ? 'selected' : ''}>${esc(p.name)}</option>`)).join('');
   return `<div class="view"><form id="gift-form" novalidate>
-    <header class="topbar">
-      <button type="button" class="icon-btn" data-act="back" aria-label="${tr('back')}">‹</button>
+    <header class="topbar form-bar">
+      <button type="button" class="link-btn cancel" data-act="back">${tr('cancel')}</button>
       <h2>${heading}</h2>
+      <button class="save-pill">${tr('save')}</button>
     </header>
     <label class="field"><span>${tr('idea')}</span>
       <input type="text" name="text" value="${g ? esc(g.text) : ''}" maxlength="200" placeholder="${tr('ideaPlaceholder')}" autocomplete="off" ${g ? '' : 'autofocus'}></label>
@@ -427,10 +428,7 @@ function formHtml() {
       <div class="photos" id="photos">${photosHtml()}</div>
       <p class="small-note">${tr('photoHint', MAX_PHOTOS)}</p>
     </div>
-    <div class="btns">
-      ${g ? `<button type="button" class="btn danger" data-act="delete-gift">${tr('delete')}</button>` : ''}
-      <button class="btn primary grow">${tr('save')}</button>
-    </div>
+    ${g ? `<div class="btns center"><button type="button" class="btn danger" data-act="delete-gift">${tr('delete')}</button></div>` : ''}
   </form></div>`;
 }
 const NEW_OCCASION = '__new__';

@@ -3,7 +3,7 @@
 /* All the app's text. {} is filled in by the app. */
 const TEXT = {
   en: {
-    title: 'Gifts',
+    title: 'elf',
     occ_all: 'All',
     occ_christmas: 'Christmas',
     occ_birthday: 'Birthday',
@@ -102,10 +102,11 @@ const TEXT = {
 
     madeBy: 'made by gionzana',
     coffee: '☕ buy me a coffee',
-    moreApps: 'find more apps by me on {}',
+    moreApps: 'find more',
+    moreAppsLink: 'apps by me',
   },
   it: {
-    title: 'Regali',
+    title: 'elf',
     occ_all: 'Tutti',
     occ_christmas: 'Natale',
     occ_birthday: 'Compleanno',
@@ -204,6 +205,7 @@ const TEXT = {
 
     madeBy: 'creata da gionzana',
     coffee: '☕ offrimi un caffè',
-    moreApps: 'trova altre mie app su {}',
+    moreApps: 'trova altre',
+    moreAppsLink: 'mie app',
   },
 };

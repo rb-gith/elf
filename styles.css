@@ -44,6 +44,12 @@ h1, h2, h3, p { margin: 0; }
 .icon-btn { width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 10px; background: transparent; font-size: 28px; line-height: 1; flex: none; }
 .icon-btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .link-btn { border: 0; background: transparent; color: var(--red); padding: 10px 8px; font-size: 15px; flex: none; }
+/* Gift form: Cancel · title · Save, staying at the top so the keyboard never covers Save */
+.form-bar { position: sticky; top: 0; z-index: 5; background: var(--page); margin: 0 -16px 8px; padding: env(safe-area-inset-top) 10px 6px; border-bottom: 1px solid var(--line); }
+.form-bar h2 { text-align: center; font-size: 19px; }
+.form-bar .cancel { color: var(--muted); padding-left: 6px; }
+.save-pill { flex: none; min-height: 38px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--red); color: var(--on-red); font-weight: 500; font-size: 15px; }
+.btns.center { justify-content: center; margin-top: 28px; }
 
 /* ---------- Progress bars ---------- */
 .summary { display: flex; justify-content: space-between; color: var(--muted); font-size: 14px; margin: 2px 0 6px; }
