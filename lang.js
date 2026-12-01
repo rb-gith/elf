@@ -3,7 +3,7 @@
 /* All the app's text. {} is filled in by the app. */
 const TEXT = {
   en: {
-    title: 'elf',
+    title: 'ELF',
     occ_all: 'All',
     occ_christmas: 'Christmas',
     occ_birthday: 'Birthday',
@@ -106,7 +106,7 @@ const TEXT = {
     moreAppsLink: 'apps by me',
   },
   it: {
-    title: 'elf',
+    title: 'ELF',
     occ_all: 'Tutti',
     occ_christmas: 'Natale',
     occ_birthday: 'Compleanno',
