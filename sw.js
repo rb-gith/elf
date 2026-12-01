@@ -1,5 +1,5 @@
 // Bump VERSION whenever any app file changes, so phones download the new version.
-const VERSION = 'v6';
+const VERSION = 'v7';
 const CACHE = 'elf-' + VERSION;
 const ASSETS = [
   './',

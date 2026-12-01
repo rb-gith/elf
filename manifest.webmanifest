@@ -1,6 +1,6 @@
 {
-  "name": "ELF",
-  "short_name": "ELF",
+  "name": "Elf",
+  "short_name": "Elf",
   "description": "Your gift list for Christmas, birthdays and every occasion: people, ideas, photos, and what's bought, wrapped and given.",
   "id": "/elf-app/",
   "start_url": "./",

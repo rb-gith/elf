@@ -3,7 +3,7 @@
 /* All the app's text. {} is filled in by the app. */
 const TEXT = {
   en: {
-    title: 'ELF',
+    title: 'Elf',
     occ_all: 'All',
     occ_christmas: 'Christmas',
     occ_birthday: 'Birthday',
@@ -33,7 +33,7 @@ const TEXT = {
     emptyTitle: 'Who are you buying for?',
     emptyText: 'Add the people on your list, then their gift ideas.',
     loading: 'Opening your list…',
-    storageError: 'This browser can\'t open the app\'s storage, so ELF can\'t run here.',
+    storageError: 'This browser can\'t open the app\'s storage, so Elf can\'t run here.',
 
     stage_idea: 'idea',
     stage_bought: 'bought',
@@ -96,7 +96,7 @@ const TEXT = {
     backupSaved: 'Backup saved',
     backupFailed: 'Couldn\'t make the backup. Try again.',
     backupRestored: 'Backup restored',
-    notBackup: 'That is not an ELF backup',
+    notBackup: 'That is not an Elf backup',
     confirmImport: 'Replace everything in the app with this backup?',
     importing: 'Restoring {} of {}…',
 
@@ -106,7 +106,7 @@ const TEXT = {
     moreAppsLink: 'apps by me',
   },
   it: {
-    title: 'ELF',
+    title: 'Elf',
     occ_all: 'Tutti',
     occ_christmas: 'Natale',
     occ_birthday: 'Compleanno',
@@ -136,7 +136,7 @@ const TEXT = {
     emptyTitle: 'Per chi fai i regali?',
     emptyText: 'Aggiungi le persone della tua lista, poi le idee regalo.',
     loading: 'Apro la tua lista…',
-    storageError: 'Questo browser non riesce ad aprire la memoria dell\'app, quindi ELF non può funzionare qui.',
+    storageError: 'Questo browser non riesce ad aprire la memoria dell\'app, quindi Elf non può funzionare qui.',
 
     stage_idea: 'idea',
     stage_bought: 'comprato',
@@ -199,7 +199,7 @@ const TEXT = {
     backupSaved: 'Backup salvato',
     backupFailed: 'Non riesco a fare il backup. Riprova.',
     backupRestored: 'Backup ripristinato',
-    notBackup: 'Questo non è un backup di ELF',
+    notBackup: 'Questo non è un backup di Elf',
     confirmImport: 'Sostituire tutto il contenuto dell\'app con questo backup?',
     importing: 'Ripristino {} di {}…',
 
